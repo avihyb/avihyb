@@ -1,5 +1,5 @@
-# Avichai Ben David.
+# Avihay Ben David
 
 Software developer
 
-[avihyb@gmail.com](mailto:avihyb@gmail.com) · [avihyb.github.io](https://avihyb.github.io) · [LinkedIn](https://www.linkedin.com/in/avihyb)
+[avihay.bdev@gmail.com](mailto:avihay.bdev@gmail.com) · [avihyb.github.io](https://avihyb.github.io) · [LinkedIn](https://www.linkedin.com/in/avihyb)
